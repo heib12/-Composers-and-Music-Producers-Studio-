@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+    <meta name="google-site-verification" content="4qtykzOTuOP_khbTr3sipwjfU9ygGYgKquS8vuMJX3s" />
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2244311957196913"
      crossorigin="anonymous"></script>
 <!-- اااااااااا -->
